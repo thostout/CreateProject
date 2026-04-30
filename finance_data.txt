@@ -1,0 +1,11 @@
+Work at pool|250.0|income
+Yard work|40.0|income
+McDonalds|15.0|expense
+Work|100.0|income
+Food|20.0|expense
+Job|140.0|income
+Wendys|13.0|expense
+Money from grandparents|30.0|income
+Food|10.0|expense
+Parents|20.0|income
+Car insurence|300.0|expense
